@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#ffffff" />
-  <meta name="description" content="Siyu (Jason) Zhu is a Senior Staff Research Scientist and Tech Lead focused on long-horizon agentic SFT/RL, harness–policy co-evolution, and efficient foundation models." />
+  <meta name="description" content="Siyu (Jason) Zhu leads the Agentic Model Foundation team at LinkedIn, working on long-horizon agentic SFT/RL, harness–policy co-evolution, agentic applications, and AI-driven AutoResearch." />
   <meta name="author" content="Siyu (Jason) Zhu" />
   <meta name="robots" content="index, follow" />
   <meta property="og:type" content="profile" />
@@ -18,7 +18,7 @@
       "name": "Siyu (Jason) Zhu",
       "alternateName": "Jason Zhu",
       "jobTitle": "Senior Staff Research Scientist and Tech Lead",
-      "knowsAbout": ["Agentic Reinforcement Learning", "Long-Horizon Agentic SFT", "Harness–Policy Co-evolution", "Foundation Models", "LLM Post-training"],
+      "knowsAbout": ["Agentic Reinforcement Learning", "Long-Horizon Agentic SFT", "Harness–Policy Co-evolution", "AutoResearch", "Recursive Self-Improvement", "Agentic Search", "Foundation Models", "LLM Post-training"],
       "sameAs": [
         "https://scholar.google.com/citations?user=MgSC1CEAAAAJ",
         "https://www.linkedin.com/in/siyu-zhu/"
@@ -26,7 +26,7 @@
     }
   </script>
   <meta property="og:title" content="Siyu (Jason) Zhu — Research Scientist" />
-  <meta property="og:description" content="Long-horizon agentic SFT/RL, harness–policy co-evolution, and efficient open-source foundation models." />
+  <meta property="og:description" content="Long-horizon agentic SFT/RL, harness–policy co-evolution, agentic applications, and automated AI research." />
   <title>Siyu (Jason) Zhu — Research Scientist</title>
   <style>
     :root {
@@ -81,7 +81,9 @@
     .project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 39px; padding-top: 5px; }
     .project { min-width: 0; }
     .project-title { margin: 0 0 5px; font-size: 17px; line-height: 1.5; font-weight: 660; letter-spacing: -.16px; }
+    .project-title { color: var(--ink-strong); }
     .project-title a { color: var(--blue); }
+    .project-desc a { color: var(--blue); text-decoration: underline; text-decoration-color: #b4cbe1; text-underline-offset: 3px; }
     .project-title a:hover { color: var(--blue); }
     .project-desc { margin: 0; color: #576067; font-size: 15.5px; line-height: 1.72; }
     .project-link { margin-top: 8px; font-size: 14px; }
@@ -148,10 +150,10 @@
     <main>
       <section class="hero" id="about" aria-labelledby="name">
         <div>
-          <p class="eyebrow">Senior Staff Research Scientist &amp; Tech Lead · Foundation Models</p>
+          <p class="eyebrow">Senior Staff Research Scientist &amp; Tech Lead · Agentic Model Foundation</p>
           <h1 id="name">Siyu (Jason) Zhu</h1>
-          <p class="intro">I work on <strong>long-horizon agentic SFT/RL</strong>, <strong>harness–policy co-evolution</strong>, and efficient foundation models—with a focus on enabling smaller, open-source models to reason, plan, and use tools reliably.</p>
-          <p class="bio">I am a Senior Staff Research Scientist and Tech Lead on LinkedIn’s Foundation Models team, <strong>leading 20+ research scientists and engineers</strong> across post-training research and strategic GenAI initiatives. My work spans scalable synthetic data, verifiable reward signals, and efficient post-training. Previously, I built large-scale ranking and personalization systems.</p>
+          <p class="intro">I work on <strong>long-horizon agentic SFT/RL</strong>, <strong>harness–policy co-evolution</strong>, and building reliable, production-scale AI agents. My recent focus is on <strong>AutoResearch and recursive self-improvement</strong>—using AI to iteratively improve prompts, agent harnesses, and the models powering them.</p>
+          <p class="bio">I am a Senior Staff Research Scientist and Tech Lead on LinkedIn’s <strong>Agentic Model Foundation team</strong>, <strong>leading 20+ research scientists and engineers</strong> across post-training research and agentic product development. My work spans tool-using search agents, synthetic data, verifiable reward signals, and efficient LLM systems. Previously, I built large-scale ranking and personalization systems.</p>
           <div class="link-row" aria-label="Profile links">
             <a href="https://scholar.google.com/citations?user=MgSC1CEAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar <span class="external" aria-hidden="true">↗</span></a>
             <a href="https://www.linkedin.com/in/siyu-zhu/" target="_blank" rel="noopener noreferrer">LinkedIn <span class="external" aria-hidden="true">↗</span></a>
@@ -172,9 +174,19 @@
         <article class="entry">
           <div class="entry-year">2026</div>
           <div>
+            <h3 class="entry-title"><a href="https://arxiv.org/abs/2611.18533" target="_blank" rel="noopener noreferrer">ModHarness-RL: Recasting Harnesses as Learnable and Evolving Programs for Agentic RL</a></h3>
+            <p class="entry-meta">arXiv preprint · 2611.18533 <span class="tag">· Co-first author · Harness–policy co-evolution</span></p>
+            <p class="entry-description">Learns context-compression and steering programs from agent trajectories, evolving the execution harness alongside the policy during reinforcement learning.</p>
+            <div class="entry-links"><a href="https://arxiv.org/abs/2611.18533" target="_blank" rel="noopener noreferrer">Paper ↗</a><a href="https://zlhe0.github.io/ModHarness-RL/" target="_blank" rel="noopener noreferrer">Project ↗</a></div>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-year">2026</div>
+          <div>
             <h3 class="entry-title"><a href="https://arxiv.org/abs/2610.28887" target="_blank" rel="noopener noreferrer">Building AI Research Teams for Autonomous Discovery of Linear Attention Architectures</a></h3>
-            <p class="entry-meta">arXiv preprint · 2610.28887 <span class="tag">· Co-author · Autonomous discovery</span></p>
-            <p class="entry-description">Persistent AI researchers with diverse expertise, private histories, shared evidence, and adaptive experiment allocation autonomously discover stronger linear attention architectures.</p>
+            <p class="entry-meta">arXiv preprint · 2610.28887 <span class="tag">· Co-author · Autonomous AI research</span></p>
+            <p class="entry-description">A team of persistent, discipline-specialized AI researchers shares evidence and adaptively allocates experiments to discover linear-attention architectures that outperform GDN2 at 1.3B scale.</p>
             <div class="entry-links"><a href="https://arxiv.org/abs/2610.28887" target="_blank" rel="noopener noreferrer">Paper ↗</a></div>
           </div>
         </article>
@@ -228,14 +240,23 @@
         </div>
         <div class="project-grid">
           <article class="project">
+            <h3 class="project-title">AutoResearch &amp; Harness Optimization</h3>
+            <p class="project-desc">Led an AI-driven optimization loop that proposes harness and prompt changes, runs experiments, and evaluates outcomes. Delivered 20% lower latency to up to 3× speedups across internal data-exploration and agentic search products, with improvements ramped to production.</p>
+            <div class="project-link"><a href="https://arxiv.org/abs/2611.18533" target="_blank" rel="noopener noreferrer">Related harness research ↗</a></div>
+          </article>
+          <article class="project">
+            <h3 class="project-title">LinkedIn Agentic Search</h3>
+            <p class="project-desc">Led development of a multi-hop agentic search system using LinkedIn Economic Graph APIs. Combined tool-using agents, rubric-based evaluation, and verifiable signals to improve complex career and job discovery.</p>
+          </article>
+          <article class="project">
             <h3 class="project-title"><a href="https://huggingface.co/blog/LinkedIn/gpt-oss-agentic-rl" target="_blank" rel="noopener noreferrer">GPT-OSS Agentic RL ↗</a></h3>
             <p class="project-desc">Led the team that unblocked agentic RL training for GPT-OSS, making practical agent training more accessible to the open-source community.</p>
             <div class="project-link"><a href="https://huggingface.co/blog/LinkedIn/gpt-oss-agentic-rl" target="_blank" rel="noopener noreferrer">Hugging Face blog ↗</a></div>
           </article>
           <article class="project">
-            <h3 class="project-title"><a href="https://github.com/linkedin/Liger-Kernel" target="_blank" rel="noopener noreferrer">Liger-Kernel ↗</a></h3>
-            <p class="project-desc">Co-author and contributor to an open-source suite of Triton kernels for faster, more memory-efficient LLM training.</p>
-            <div class="project-link"><a href="https://github.com/linkedin/Liger-Kernel" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></div>
+            <h3 class="project-title">Open-Source LLM Efficiency</h3>
+            <p class="project-desc">Co-authored <a href="https://github.com/linkedin/Liger-Kernel" target="_blank" rel="noopener noreferrer">Liger-Kernel ↗</a>, enabling ~20% higher training throughput and ~60% lower memory use. Developed and led the open-sourcing of <a href="https://github.com/linkedin/QuantEase" target="_blank" rel="noopener noreferrer">QuantEase ↗</a>, an optimization-based LLM quantization method.</p>
+            <div class="project-link"><a href="https://github.com/linkedin/Liger-Kernel" target="_blank" rel="noopener noreferrer">Liger-Kernel</a> · <a href="https://github.com/linkedin/QuantEase" target="_blank" rel="noopener noreferrer">QuantEase</a></div>
           </article>
           <article class="project">
             <h3 class="project-title"><a href="https://www.linkedin.com/blog/engineering/generative-ai/how-we-built-domain-adapted-foundation-genai-models-to-power-our-platform/" target="_blank" rel="noopener noreferrer">LinkedIn Foundation Models ↗</a></h3>
@@ -250,7 +271,7 @@
         </div>
       </section>
 
-      <p class="closing">I’m interested in research that turns capable language models into reliable agents—and makes those capabilities practical and accessible.</p>
+      <p class="closing">I’m interested in making AI agents more capable and reliable—and in using AI itself to accelerate how those agents and their models are developed.</p>
     </main>
 
     <footer>
